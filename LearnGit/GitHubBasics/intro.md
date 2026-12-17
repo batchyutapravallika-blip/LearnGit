@@ -34,4 +34,10 @@ A repository can be public or private:
 ## Why Developers Use GitHub
 
 Developers use GitHub to back up and share code, build a portfolio, collaborate with teams, review code, and contribute to open-source projects.
-It is also really helpful for students to showcase their projects.
+It is very helpful for students to showcase their projects.
+## Benefits of GitHub for Students
+
+GitHub helps students showcase their academic and personal projects.
+It allows them to collaborate with classmates and work on team projects.
+Students can contribute to open-source projects and learn from experienced developers.
+It also helps them build a developer portfolio that they can share during internship and placement applications.
