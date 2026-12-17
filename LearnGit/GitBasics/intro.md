@@ -42,6 +42,7 @@ The repository stores commits. A commit records staged changes along with inform
 4. Stage the changes you want to save.
 5. Commit the staged changes with a meaningful message.
 6. Push commits to a remote repository when you want to share them.
+7. This is how a basic workflow of git looks like
 
 ## Git and GitHub
 
