@@ -2,7 +2,7 @@
 
 ## What Is Git?
 
-Git is a distributed version control system. It records changes made to files so that developers can review earlier versions, work on separate features, and collaborate without passing project folders back and forth.
+Git is  version control system. It records changes made to files so that developers can review earlier versions, work on separate features, and collaborate without passing project folders back and forth.
 
 Git is distributed because each developer can have a complete local copy of the repository and its history.
 
